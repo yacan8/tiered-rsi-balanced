@@ -1,7 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="96" fill="#f4f6f8"/>
-  <path d="M96 344c48-16 64-112 112-112s64 96 112 96 64-48 96-48" fill="none" stroke="#0a7ea3" stroke-width="28" stroke-linecap="round"/>
-  <path d="M96 404h320" stroke="#d92d20" stroke-width="14" stroke-linecap="round" stroke-dasharray="18 14"/>
-  <circle cx="386" cy="148" r="28" fill="#dc6803"/>
-  <path d="M96 148h74M96 218h52" stroke="#17202b" stroke-width="22" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="background" x1="72" y1="46" x2="452" y2="472" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18272B"/>
+      <stop offset="1" stop-color="#0C1113"/>
+    </linearGradient>
+    <linearGradient id="low-tide" x1="98" y1="370" x2="414" y2="370" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#759E9B"/>
+      <stop offset="1" stop-color="#92ADA2"/>
+    </linearGradient>
+    <linearGradient id="mid-tide" x1="136" y1="302" x2="392" y2="302" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8FA8A3"/>
+      <stop offset="1" stop-color="#B4B39B"/>
+    </linearGradient>
+    <linearGradient id="high-tide" x1="188" y1="232" x2="374" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B6AF91"/>
+      <stop offset="1" stop-color="#D1B37F"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#background)"/>
+  <rect x="15" y="15" width="482" height="482" rx="99" fill="none" stroke="#405257" stroke-opacity=".5"/>
+  <path d="M96 368C142 324 184 324 230 368C276 412 320 412 414 368" fill="none" stroke="url(#low-tide)" stroke-width="27" stroke-linecap="round"/>
+  <path d="M136 300C178 260 216 260 258 300C300 340 336 340 392 300" fill="none" stroke="url(#mid-tide)" stroke-width="27" stroke-linecap="round"/>
+  <path d="M188 232C224 196 254 196 290 232C326 268 346 268 374 232" fill="none" stroke="url(#high-tide)" stroke-width="27" stroke-linecap="round"/>
+  <circle cx="374" cy="232" r="13" fill="#D1B37F"/>
 </svg>
