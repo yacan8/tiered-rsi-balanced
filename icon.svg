@@ -19,8 +19,10 @@
   </defs>
   <rect width="512" height="512" rx="112" fill="url(#background)"/>
   <rect x="15" y="15" width="482" height="482" rx="99" fill="none" stroke="#405257" stroke-opacity=".5"/>
-  <path d="M96 368C142 324 184 324 230 368C276 412 320 412 414 368" fill="none" stroke="url(#low-tide)" stroke-width="27" stroke-linecap="round"/>
-  <path d="M136 300C178 260 216 260 258 300C300 340 336 340 392 300" fill="none" stroke="url(#mid-tide)" stroke-width="27" stroke-linecap="round"/>
-  <path d="M188 232C224 196 254 196 290 232C326 268 346 268 374 232" fill="none" stroke="url(#high-tide)" stroke-width="27" stroke-linecap="round"/>
-  <circle cx="374" cy="232" r="13" fill="#D1B37F"/>
+  <g transform="translate(0 -44)">
+    <path d="M96 368C142 324 184 324 230 368C276 412 320 412 414 368" fill="none" stroke="url(#low-tide)" stroke-width="27" stroke-linecap="round"/>
+    <path d="M136 300C178 260 216 260 258 300C300 340 336 340 392 300" fill="none" stroke="url(#mid-tide)" stroke-width="27" stroke-linecap="round"/>
+    <path d="M188 232C224 196 254 196 290 232C326 268 346 268 374 232" fill="none" stroke="url(#high-tide)" stroke-width="27" stroke-linecap="round"/>
+    <circle cx="374" cy="232" r="13" fill="#D1B37F"/>
+  </g>
 </svg>
