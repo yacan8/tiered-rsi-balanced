@@ -1,4 +1,4 @@
-const cacheName = 'tiered-rsi-balanced-20261129182607';
+const cacheName = 'tiered-rsi-balanced-20261129183924';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
